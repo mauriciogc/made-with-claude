@@ -38,6 +38,7 @@
 <p align="center">
   <a href="https://sling-rush.mauriciogc.workers.dev"><img src="img/jugar.svg" alt="Jugar Sling Rush" height="46"></a>
   <a href="https://cdn.jsdelivr.net/gh/mauriciogc/made-with-claude@main/juegos/sling-rush/partida.mp4"><img src="img/ver-video.svg" alt="Ver el video de Sling Rush" height="46"></a>
+  <a href="https://github.com/mauriciogc/sling-rush"><img src="img/ver-codigo.svg" alt="Ver el código de Sling Rush" height="46"></a>
 </p>
 
 <p align="center">
@@ -72,6 +73,7 @@
 <p align="center">
   <a href="https://mauriciogc.github.io/si-cabe/"><img src="img/jugar.svg" alt="Jugar ¡Sí Cabe!" height="46"></a>
   <a href="https://cdn.jsdelivr.net/gh/mauriciogc/made-with-claude@main/juegos/si-cabe/partida.mp4"><img src="img/ver-video.svg" alt="Ver el video de ¡Sí Cabe!" height="46"></a>
+  <a href="https://github.com/mauriciogc/si-cabe"><img src="img/ver-codigo.svg" alt="Ver el código de ¡Sí Cabe!" height="46"></a>
 </p>
 
 <p align="center">
