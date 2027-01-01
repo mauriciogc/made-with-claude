@@ -1,28 +1,44 @@
-<h1 align="center">Hecho con Claude</h1>
-<p align="center">Juegos y herramientas para el navegador que hice junto con <a href="https://claude.com/claude-code">Claude Code</a>.<br>Todo se abre con un clic, sin instalar nada.</p>
+<p align="center"><img src="img/banner.webp" alt="Made with Claude: ocho juegos y herramientas que se abren con un clic" width="100%"></p>
 
-<p align="center">
-  <a href="#sling-rush">Sling Rush</a> ·
-  <a href="#si-cabe">¡Sí Cabe!</a> ·
-  <a href="#pounce">Pounce!</a> ·
-  <a href="#solitaire">Solitaire</a> ·
-  <a href="#hexico">Hexico</a> ·
-  <a href="#stickn-peel">Stick’n Peel</a> ·
-  <a href="#cubostudio">CuboStudio</a> ·
-  <a href="#living-world">Living World</a>
-</p>
+<h1 align="center">Made with Claude</h1>
+<p align="center">Juegos y herramientas para el navegador que hice junto con <a href="https://claude.com/claude-code">Claude Code</a>.<br>Sin descargas ni cuentas: los abres y ya.</p>
+
+## De un vistazo
+
+| | De qué va | Compu | Celular | Control | Se instala | Sin internet |
+|---|---|:-:|:-:|:-:|:-:|:-:|
+| [**Sling Rush**](#sling-rush) | Carreras | **Sí** | **Sí** | **Sí** | **Sí** | **Sí** |
+| [**¡Sí Cabe!**](#si-cabe) | Entregas en camioneta | **Sí** | – | **Sí** | **Sí** | **Sí** |
+| [**Pounce!**](#pounce) | Saltos de un toque | **Sí** | **Sí** | – | **Sí** | **Sí** |
+| [**Solitaire**](#solitaire) | Cartas | **Sí** | **Sí** | – | **Sí** | **Sí** |
+| [**Hexico**](#hexico) | Losetas | **Sí** | – | – | – | – |
+| [**Stick’n Peel**](#stickn-peel) | Bloques | **Sí** | **Sí** | – | **Sí** | **Sí** |
+| [**CuboStudio**](#cubostudio) | Figuras en 3D | **Sí** | – | – | – | – |
+| [**Living World**](#living-world) | Un mundo que vive solo | **Sí** | – | – | – | – |
+
+**Se instala** quiere decir que puedes ponerlo como app: en Chrome o Edge, con el botón de instalar de la barra de direcciones; en iPhone, con Compartir → Agregar a inicio. **Sin internet** es después de abrirlo una vez con conexión.
 
 ---
 
 <a name="sling-rush"></a>
 
-## Sling Rush
+<h2 align="center">Sling Rush</h2>
 
-**Carreras locas cuesta abajo.** Una bolita suave con cara rueda, salta y esquiva trampas por pistas flotantes contra siete rivales. Cada carrera es una pista distinta: castillos, ríos, praderas, tubos y hasta una estampida de borregos.
+<p align="center"><b>Carreras locas cuesta abajo.</b><br>Una bolita suave con cara rueda, salta y esquiva trampas por pistas flotantes contra siete rivales. Cada carrera es una pista distinta: castillos, ríos, praderas, tubos y hasta una estampida de borregos.</p>
 
-<a href="https://sling-rush.mauriciogc.workers.dev"><b>Jugar</b></a> · <a href="juegos/sling-rush/video.mp4">Video completo</a> · compu (teclado o control) y celular
+<p align="center">
+  <img src="img/compu.svg" alt="Compu" height="28">
+  <img src="img/celular.svg" alt="Celular" height="28">
+  <img src="img/control.svg" alt="Control" height="28">
+  <img src="img/app.svg" alt="Se instala" height="28">
+  <img src="img/offline.svg" alt="Sin internet" height="28">
+</p>
 
-<p align="center"><a href="juegos/sling-rush/video.mp4"><img src="juegos/sling-rush/video.webp" alt="Video de Sling Rush" width="720"></a></p>
+<p align="center"><a href="juegos/sling-rush/video.mp4"><img src="juegos/sling-rush/video.webp" alt="Video de Sling Rush" width="760"></a></p>
+
+<p align="center"><a href="https://sling-rush.mauriciogc.workers.dev"><img src="img/jugar.svg" alt="Jugar Sling Rush" height="48"></a></p>
+
+<p align="center"><a href="juegos/sling-rush/video.mp4">Ver el video completo</a></p>
 
 <p align="center">
   <img src="juegos/sling-rush/1.webp" alt="Trampolines en la pista" title="Trampolines en la pista" width="32%">
@@ -30,17 +46,32 @@
   <img src="juegos/sling-rush/3.webp" alt="La estampida de borregos" title="La estampida de borregos" width="32%">
 </p>
 
+<table align="center">
+  <tr><td><b>Se juega con</b></td><td>Teclado, control o un dedo en el celular</td></tr>
+  <tr><td><b>Modo</b></td><td>Solo contra siete rivales, o con amigos en salas con código</td></tr>
+  <tr><td><b>Por dentro</b></td><td>TypeScript, Three.js y Rapier</td></tr>
+</table>
+
 ---
 
 <a name="si-cabe"></a>
 
-## ¡Sí Cabe!
+<h2 align="center">¡Sí Cabe!</h2>
 
-**Fletes, mudanzas y jalones.** Un juego arcade de entregas en una camionetita roja por San Apretón, un pueblo de la costa. Lo que llevas atrás se bambolea en cada curva, y el cliente no deja de platicar.
+<p align="center"><b>Fletes, mudanzas y jalones.</b><br>Un juego arcade de entregas en una camionetita roja por San Apretón, un pueblo de la costa. Lo que llevas atrás se bambolea en cada curva, y el cliente no deja de platicar.</p>
 
-<a href="https://mauriciogc.github.io/si-cabe/"><b>Jugar</b></a> · <a href="juegos/si-cabe/video.mp4">Video completo</a> · compu (teclado o control)
+<p align="center">
+  <img src="img/compu.svg" alt="Compu" height="28">
+  <img src="img/control.svg" alt="Control" height="28">
+  <img src="img/app.svg" alt="Se instala" height="28">
+  <img src="img/offline.svg" alt="Sin internet" height="28">
+</p>
 
-<p align="center"><a href="juegos/si-cabe/video.mp4"><img src="juegos/si-cabe/video.webp" alt="Video de ¡Sí Cabe!" width="720"></a></p>
+<p align="center"><a href="juegos/si-cabe/video.mp4"><img src="juegos/si-cabe/video.webp" alt="Video de ¡Sí Cabe!" width="760"></a></p>
+
+<p align="center"><a href="https://mauriciogc.github.io/si-cabe/"><img src="img/jugar.svg" alt="Jugar ¡Sí Cabe!" height="48"></a></p>
+
+<p align="center"><a href="juegos/si-cabe/video.mp4">Ver el video completo</a></p>
 
 <p align="center">
   <img src="juegos/si-cabe/1.webp" alt="Llegando por don Chuy" title="Llegando por don Chuy" width="32%">
@@ -48,17 +79,32 @@
   <img src="juegos/si-cabe/3.webp" alt="El malecón" title="El malecón" width="32%">
 </p>
 
+<table align="center">
+  <tr><td><b>Se juega con</b></td><td>Teclado o control</td></tr>
+  <tr><td><b>Modo</b></td><td>Un jugador</td></tr>
+  <tr><td><b>Por dentro</b></td><td>TypeScript, Three.js y Rapier</td></tr>
+</table>
+
 ---
 
 <a name="pounce"></a>
 
-## Pounce!
+<h2 align="center">Pounce!</h2>
 
-**Salta de mueble en mueble.** Un juego de un toque con un gato que se está mudando: mantén presionado para cargar el salto, suelta y cae en el centro para subir el combo.
+<p align="center"><b>Salta de mueble en mueble.</b><br>Un juego de un toque con un gato que se está mudando: mantén presionado para cargar el salto, suelta y cae en el centro para subir el combo.</p>
 
-<a href="https://mauriciogc.github.io/pounce/"><b>Jugar</b></a> · <a href="juegos/pounce/video.mp4">Video completo</a> · <a href="https://github.com/mauriciogc/pounce">Código</a> · compu y celular
+<p align="center">
+  <img src="img/compu.svg" alt="Compu" height="28">
+  <img src="img/celular.svg" alt="Celular" height="28">
+  <img src="img/app.svg" alt="Se instala" height="28">
+  <img src="img/offline.svg" alt="Sin internet" height="28">
+</p>
 
 <p align="center"><a href="juegos/pounce/video.mp4"><img src="juegos/pounce/video.webp" alt="Video de Pounce!" width="300"></a></p>
+
+<p align="center"><a href="https://mauriciogc.github.io/pounce/"><img src="img/jugar.svg" alt="Jugar Pounce!" height="48"></a></p>
+
+<p align="center"><a href="juegos/pounce/video.mp4">Ver el video completo</a> · <a href="https://github.com/mauriciogc/pounce">Ver el código</a></p>
 
 <p align="center">
   <img src="juegos/pounce/1.webp" alt="Portada" title="Portada" height="380">
@@ -66,17 +112,32 @@
   <img src="juegos/pounce/3.webp" alt="Con pastel y todo" title="Con pastel y todo" height="380">
 </p>
 
+<table align="center">
+  <tr><td><b>Se juega con</b></td><td>Un solo toque o clic</td></tr>
+  <tr><td><b>Modo</b></td><td>Un jugador</td></tr>
+  <tr><td><b>Por dentro</b></td><td>JavaScript y Three.js</td></tr>
+</table>
+
 ---
 
 <a name="solitaire"></a>
 
-## Solitaire
+<h2 align="center">Solitaire</h2>
 
-**Un solitario TriPeaks que viaja por el espacio.** Junta cartas una arriba o una abajo y limpia la mesa. Tiene 5,200 niveles, 35 cartas especiales, mesas que se mueven, jefes y fiestas de todo el mundo.
+<p align="center"><b>Un solitario TriPeaks que viaja por el espacio.</b><br>Junta cartas una arriba o una abajo y limpia la mesa. Tiene 5,200 niveles, 35 cartas especiales, mesas que se mueven, jefes y fiestas de todo el mundo.</p>
 
-<a href="https://mauriciogc.github.io/solitaire/"><b>Jugar</b></a> · <a href="juegos/solitaire/video.mp4">Video completo</a> · <a href="https://github.com/mauriciogc/solitaire">Código</a> · compu y celular
+<p align="center">
+  <img src="img/compu.svg" alt="Compu" height="28">
+  <img src="img/celular.svg" alt="Celular" height="28">
+  <img src="img/app.svg" alt="Se instala" height="28">
+  <img src="img/offline.svg" alt="Sin internet" height="28">
+</p>
 
-<p align="center"><a href="juegos/solitaire/video.mp4"><img src="juegos/solitaire/video.webp" alt="Video de Solitaire" width="720"></a></p>
+<p align="center"><a href="juegos/solitaire/video.mp4"><img src="juegos/solitaire/video.webp" alt="Video de Solitaire" width="760"></a></p>
+
+<p align="center"><a href="https://mauriciogc.github.io/solitaire/"><img src="img/jugar.svg" alt="Jugar Solitaire" height="48"></a></p>
+
+<p align="center"><a href="juegos/solitaire/video.mp4">Ver el video completo</a> · <a href="https://github.com/mauriciogc/solitaire">Ver el código</a></p>
 
 <p align="center">
   <img src="juegos/solitaire/1.webp" alt="Una mesa en espiral" title="Una mesa en espiral" height="175">
@@ -84,17 +145,29 @@
   <img src="juegos/solitaire/3.webp" alt="El mapa" title="El mapa" height="175">
 </p>
 
+<table align="center">
+  <tr><td><b>Se juega con</b></td><td>Dedo, ratón o teclado; en el celular, mejor acostado</td></tr>
+  <tr><td><b>Modo</b></td><td>Un jugador</td></tr>
+  <tr><td><b>Por dentro</b></td><td>JavaScript, SVG y Three.js</td></tr>
+</table>
+
 ---
 
 <a name="hexico"></a>
 
-## Hexico
+<h2 align="center">Hexico</h2>
 
-**México por descubrir, loseta por loseta.** Un juego de islas de hexágonos pintadas en acuarela, una por cada estado de México. Los pueblos crecen a ciudades, los campos se vuelven milpa y los canales, chinampas.
+<p align="center"><b>México por descubrir, loseta por loseta.</b><br>Un juego de islas de hexágonos pintadas en acuarela, una por cada estado de México. Los pueblos crecen a ciudades, los campos se vuelven milpa y los canales, chinampas.</p>
 
-<a href="https://mauriciogc.github.io/Hexico/"><b>Jugar</b></a> · <a href="juegos/hexico/video.mp4">Video completo</a> · <a href="https://github.com/mauriciogc/Hexico">Código</a> · compu (teclado y ratón)
+<p align="center">
+  <img src="img/compu.svg" alt="Compu" height="28">
+</p>
 
-<p align="center"><a href="juegos/hexico/video.mp4"><img src="juegos/hexico/video.webp" alt="Video de Hexico" width="720"></a></p>
+<p align="center"><a href="juegos/hexico/video.mp4"><img src="juegos/hexico/video.webp" alt="Video de Hexico" width="760"></a></p>
+
+<p align="center"><a href="https://mauriciogc.github.io/Hexico/"><img src="img/jugar.svg" alt="Jugar Hexico" height="48"></a></p>
+
+<p align="center"><a href="juegos/hexico/video.mp4">Ver el video completo</a> · <a href="https://github.com/mauriciogc/Hexico">Ver el código</a></p>
 
 <p align="center">
   <img src="juegos/hexico/1.webp" alt="El mapa de los estados" title="El mapa de los estados" width="32%">
@@ -102,17 +175,32 @@
   <img src="juegos/hexico/3.webp" alt="Un canal se vuelve chinampa" title="Un canal se vuelve chinampa" width="32%">
 </p>
 
+<table align="center">
+  <tr><td><b>Se juega con</b></td><td>Teclado y ratón</td></tr>
+  <tr><td><b>Modo</b></td><td>Un jugador</td></tr>
+  <tr><td><b>Por dentro</b></td><td>JavaScript y Three.js</td></tr>
+</table>
+
 ---
 
 <a name="stickn-peel"></a>
 
-## Stick’n Peel
+<h2 align="center">Stick’n Peel</h2>
 
-**Pega y despega.** Un juego de bloques donde cada bloque es un sticker con cara. Completa líneas para despegarlos, junta cuadernos y enfréntate a los jefes.
+<p align="center"><b>Pega y despega.</b><br>Un juego de bloques donde cada bloque es un sticker con cara. Completa líneas para despegarlos, junta cuadernos y enfréntate a los jefes.</p>
 
-<a href="https://mauriciogc.github.io/stickn-peel/"><b>Jugar</b></a> · <a href="juegos/stickn-peel/video.mp4">Video completo</a> · <a href="https://github.com/mauriciogc/stickn-peel">Código</a> · compu y celular
+<p align="center">
+  <img src="img/compu.svg" alt="Compu" height="28">
+  <img src="img/celular.svg" alt="Celular" height="28">
+  <img src="img/app.svg" alt="Se instala" height="28">
+  <img src="img/offline.svg" alt="Sin internet" height="28">
+</p>
 
 <p align="center"><a href="juegos/stickn-peel/video.mp4"><img src="juegos/stickn-peel/video.webp" alt="Video de Stick’n Peel" width="300"></a></p>
+
+<p align="center"><a href="https://mauriciogc.github.io/stickn-peel/"><img src="img/jugar.svg" alt="Jugar Stick’n Peel" height="48"></a></p>
+
+<p align="center"><a href="juegos/stickn-peel/video.mp4">Ver el video completo</a> · <a href="https://github.com/mauriciogc/stickn-peel">Ver el código</a></p>
 
 <p align="center">
   <img src="juegos/stickn-peel/1.webp" alt="Un nivel" title="Un nivel" height="380">
@@ -120,17 +208,29 @@
   <img src="juegos/stickn-peel/3.webp" alt="El librero" title="El librero" height="380">
 </p>
 
+<table align="center">
+  <tr><td><b>Se juega con</b></td><td>Arrastrando con el dedo o el ratón</td></tr>
+  <tr><td><b>Modo</b></td><td>Un jugador</td></tr>
+  <tr><td><b>Por dentro</b></td><td>JavaScript</td></tr>
+</table>
+
 ---
 
 <a name="cubostudio"></a>
 
-## CuboStudio
+<h2 align="center">CuboStudio</h2>
 
-**Arma figuras de cubitos en 3D.** Animalitos, robots, islas o lo que se te ocurra: construye, pinta, ilumina y exporta como imagen, modelo 3D o para imprimir.
+<p align="center"><b>Arma figuras de cubitos en 3D.</b><br>Animalitos, robots, islas o lo que se te ocurra: construye, pinta, ilumina y exporta como imagen, modelo 3D o para imprimir.</p>
 
-<a href="https://mauriciogc.github.io/cuboStudio/"><b>Pruébalo</b></a> · <a href="juegos/cubostudio/video.mp4">Video completo</a> · <a href="https://github.com/mauriciogc/cuboStudio">Código</a> · navegador, sin instalar nada
+<p align="center">
+  <img src="img/compu.svg" alt="Compu" height="28">
+</p>
 
-<p align="center"><a href="juegos/cubostudio/video.mp4"><img src="juegos/cubostudio/video.webp" alt="Video de CuboStudio" width="720"></a></p>
+<p align="center"><a href="juegos/cubostudio/video.mp4"><img src="juegos/cubostudio/video.webp" alt="Video de CuboStudio" width="760"></a></p>
+
+<p align="center"><a href="https://mauriciogc.github.io/cuboStudio/"><img src="img/abrir.svg" alt="Abrir CuboStudio" height="48"></a></p>
+
+<p align="center"><a href="juegos/cubostudio/video.mp4">Ver el video completo</a> · <a href="https://github.com/mauriciogc/cuboStudio">Ver el código</a></p>
 
 <p align="center">
   <img src="juegos/cubostudio/1.webp" alt="Una isla grande" title="Una isla grande" width="32%">
@@ -138,20 +238,38 @@
   <img src="juegos/cubostudio/3.webp" alt="Una llama" title="Una llama" width="32%">
 </p>
 
+<table align="center">
+  <tr><td><b>Se usa con</b></td><td>Ratón y teclado</td></tr>
+  <tr><td><b>Guardado</b></td><td>Tus figuras se guardan solas en tu navegador</td></tr>
+  <tr><td><b>Por dentro</b></td><td>JavaScript y Three.js</td></tr>
+</table>
+
 ---
 
 <a name="living-world"></a>
 
-## Living World
+<h2 align="center">Living World</h2>
 
-**Un planeta entero que vive solo.** Y una civilización que aprende sin que nadie le diga cómo. Hay tornados, volcanes, ríos que cambian de cauce y criaturas que inventan sus propias explicaciones. Cierras la pestaña y el planeta sigue.
+<p align="center"><b>Un planeta entero que vive solo.</b><br>Y una civilización que aprende sin que nadie le diga cómo. Hay tornados, volcanes, ríos que cambian de cauce y criaturas que inventan sus propias explicaciones. Cierras la pestaña y el planeta sigue.</p>
 
-<a href="https://mauriciogc.github.io/living-world/"><b>Pruébalo</b></a> · <a href="juegos/living-world/video.mp4">Video completo</a> · navegador
+<p align="center">
+  <img src="img/compu.svg" alt="Compu" height="28">
+</p>
 
-<p align="center"><a href="juegos/living-world/video.mp4"><img src="juegos/living-world/video.webp" alt="Video de Living World" width="720"></a></p>
+<p align="center"><a href="juegos/living-world/video.mp4"><img src="juegos/living-world/video.webp" alt="Video de Living World" width="760"></a></p>
+
+<p align="center"><a href="https://mauriciogc.github.io/living-world/"><img src="img/abrir.svg" alt="Abrir Living World" height="48"></a></p>
+
+<p align="center"><a href="juegos/living-world/video.mp4">Ver el video completo</a></p>
 
 <p align="center">
   <img src="juegos/living-world/1.webp" alt="El planeta" title="El planeta" width="32%">
   <img src="juegos/living-world/2.webp" alt="Un tornado" title="Un tornado" width="32%">
   <img src="juegos/living-world/3.webp" alt="Un grupo de criaturas" title="Un grupo de criaturas" width="32%">
 </p>
+
+<table align="center">
+  <tr><td><b>Se usa con</b></td><td>Ratón</td></tr>
+  <tr><td><b>Modo</b></td><td>Tú solo observas</td></tr>
+  <tr><td><b>Por dentro</b></td><td>TypeScript, Three.js y el clima real de Open-Meteo</td></tr>
+</table>
