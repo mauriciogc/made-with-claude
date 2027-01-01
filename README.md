@@ -212,15 +212,6 @@
 
 ---
 
-## Quiénes lo hicimos
-
-<table align="center">
-  <tr>
-    <td align="center" valign="top" width="320"><img src="https://cdn.jsdelivr.net/gh/mauriciogc/sling-rush@main/docs/img/mau.webp" alt="Mauricio hecho bolita" width="220"><br><b><a href="https://github.com/mauriciogc">Mauricio García</a></b><br>Las ideas, las decisiones y probarlo todo hasta que se sintiera bien</td>
-    <td align="center" valign="top" width="320"><img src="https://cdn.jsdelivr.net/gh/mauriciogc/sling-rush@main/docs/img/claude.webp" alt="Claude hecho bolita" width="220"><br><b><a href="https://claude.com/claude-code">Claude</a></b><br>El código, los dibujos y las pruebas</td>
-  </tr>
-</table>
-
 ## Licencia
 
 [MIT](LICENSE) para lo que hay en este repositorio. El código de cada juego está en el suyo, con sus propias condiciones.

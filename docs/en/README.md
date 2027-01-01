@@ -212,15 +212,6 @@
 
 ---
 
-## Who made it
-
-<table align="center">
-  <tr>
-    <td align="center" valign="top" width="320"><img src="https://cdn.jsdelivr.net/gh/mauriciogc/sling-rush@main/docs/img/mau.webp" alt="Mauricio as a little ball" width="220"><br><b><a href="https://github.com/mauriciogc">Mauricio García</a></b><br>The ideas, the decisions and testing everything until it felt right</td>
-    <td align="center" valign="top" width="320"><img src="https://cdn.jsdelivr.net/gh/mauriciogc/sling-rush@main/docs/img/claude.webp" alt="Claude as a little ball" width="220"><br><b><a href="https://claude.com/claude-code">Claude</a></b><br>The code, the drawings and the testing</td>
-  </tr>
-</table>
-
 ## License
 
 [MIT](../../LICENSE) for what is in this repository. The code of each game is in its own, under its own terms.
