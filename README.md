@@ -221,7 +221,7 @@
 <table align="center">
   <tr><td><b>Se juega con</b></td><td>Arrastrando con el dedo o el ratón</td></tr>
   <tr><td><b>Modo</b></td><td>Un jugador</td></tr>
-  <tr><td><b>Por dentro</b></td><td>JavaScript</td></tr>
+  <tr><td><b>Por dentro</b></td><td>JavaScript y PixiJS</td></tr>
 </table>
 
 ---
