@@ -1,7 +1,6 @@
-<p align="center"><img src="img/banner.webp" alt="Made with Claude: ocho juegos y herramientas que se abren con un clic" width="100%"></p>
+<h1 align="center"><img src="img/portada.svg" alt="Made with Claude: juegos, herramientas y otras cosas" width="100%"></h1>
 
-<h1 align="center">Made with Claude</h1>
-<p align="center">Juegos y herramientas para el navegador que hice junto con <a href="https://claude.com/claude-code">Claude Code</a>.<br>Sin descargas ni cuentas: los abres y ya.</p>
+<p align="center">Juegos, herramientas y otras cosas para el navegador que hice junto con <a href="https://claude.com/claude-code">Claude Code</a>.<br>Sin descargas ni cuentas: los abres y ya.</p>
 
 ## De un vistazo
 
