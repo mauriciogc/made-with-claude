@@ -34,11 +34,11 @@
   <img src="img/offline.svg" alt="Sin internet" height="28">
 </p>
 
-<p align="center"><a href="https://cdn.jsdelivr.net/gh/mauriciogc/made-with-claude@main/juegos/sling-rush/video.mp4"><img src="juegos/sling-rush/video.webp" alt="Video de Sling Rush" width="760"></a></p>
+<p align="center"><a href="https://cdn.jsdelivr.net/gh/mauriciogc/made-with-claude@main/juegos/sling-rush/partida.mp4"><img src="juegos/sling-rush/animacion.webp" alt="Video de Sling Rush" width="760"></a></p>
 
 <p align="center">
   <a href="https://sling-rush.mauriciogc.workers.dev"><img src="img/jugar.svg" alt="Jugar Sling Rush" height="46"></a>
-  <a href="https://cdn.jsdelivr.net/gh/mauriciogc/made-with-claude@main/juegos/sling-rush/video.mp4"><img src="img/ver-video.svg" alt="Ver el video de Sling Rush" height="46"></a>
+  <a href="https://cdn.jsdelivr.net/gh/mauriciogc/made-with-claude@main/juegos/sling-rush/partida.mp4"><img src="img/ver-video.svg" alt="Ver el video de Sling Rush" height="46"></a>
 </p>
 
 <p align="center">
@@ -68,17 +68,17 @@
   <img src="img/offline.svg" alt="Sin internet" height="28">
 </p>
 
-<p align="center"><a href="https://cdn.jsdelivr.net/gh/mauriciogc/made-with-claude@main/juegos/si-cabe/video.mp4"><img src="juegos/si-cabe/video.webp" alt="Video de ¡Sí Cabe!" width="760"></a></p>
+<p align="center"><a href="https://cdn.jsdelivr.net/gh/mauriciogc/made-with-claude@main/juegos/si-cabe/partida.mp4"><img src="juegos/si-cabe/animacion.webp" alt="Video de ¡Sí Cabe!" width="760"></a></p>
 
 <p align="center">
   <a href="https://mauriciogc.github.io/si-cabe/"><img src="img/jugar.svg" alt="Jugar ¡Sí Cabe!" height="46"></a>
-  <a href="https://cdn.jsdelivr.net/gh/mauriciogc/made-with-claude@main/juegos/si-cabe/video.mp4"><img src="img/ver-video.svg" alt="Ver el video de ¡Sí Cabe!" height="46"></a>
+  <a href="https://cdn.jsdelivr.net/gh/mauriciogc/made-with-claude@main/juegos/si-cabe/partida.mp4"><img src="img/ver-video.svg" alt="Ver el video de ¡Sí Cabe!" height="46"></a>
 </p>
 
 <p align="center">
-  <img src="juegos/si-cabe/1.webp" alt="Llegando por don Chuy" title="Llegando por don Chuy" width="32%">
-  <img src="juegos/si-cabe/2.webp" alt="La glorieta, con la maquinita a cuestas" title="La glorieta, con la maquinita a cuestas" width="32%">
-  <img src="juegos/si-cabe/3.webp" alt="El malecón" title="El malecón" width="32%">
+  <img src="juegos/si-cabe/rocola.webp" alt="Chabelita y su rocola, a bordo" title="Chabelita y su rocola, a bordo" width="32%">
+  <img src="juegos/si-cabe/muelle.webp" alt="Llegando a Los Muelles" title="Llegando a Los Muelles" width="32%">
+  <img src="juegos/si-cabe/entregado.webp" alt="¡Entregado!" title="¡Entregado!" width="32%">
 </p>
 
 <table align="center">
@@ -102,11 +102,11 @@
   <img src="img/offline.svg" alt="Sin internet" height="28">
 </p>
 
-<p align="center"><a href="https://cdn.jsdelivr.net/gh/mauriciogc/made-with-claude@main/juegos/pounce/video.mp4"><img src="juegos/pounce/animacion.webp" alt="Video de Pounce!" width="760"></a></p>
+<p align="center"><a href="https://cdn.jsdelivr.net/gh/mauriciogc/made-with-claude@main/juegos/pounce/partida.mp4"><img src="juegos/pounce/animacion.webp" alt="Video de Pounce!" width="760"></a></p>
 
 <p align="center">
   <a href="https://mauriciogc.github.io/pounce/"><img src="img/jugar.svg" alt="Jugar Pounce!" height="46"></a>
-  <a href="https://cdn.jsdelivr.net/gh/mauriciogc/made-with-claude@main/juegos/pounce/video.mp4"><img src="img/ver-video.svg" alt="Ver el video de Pounce!" height="46"></a>
+  <a href="https://cdn.jsdelivr.net/gh/mauriciogc/made-with-claude@main/juegos/pounce/partida.mp4"><img src="img/ver-video.svg" alt="Ver el video de Pounce!" height="46"></a>
   <a href="https://github.com/mauriciogc/pounce"><img src="img/ver-codigo.svg" alt="Ver el código de Pounce!" height="46"></a>
 </p>
 
@@ -137,18 +137,18 @@
   <img src="img/offline.svg" alt="Sin internet" height="28">
 </p>
 
-<p align="center"><a href="https://cdn.jsdelivr.net/gh/mauriciogc/made-with-claude@main/juegos/solitaire/video.mp4"><img src="juegos/solitaire/video.webp" alt="Video de Solitaire" width="760"></a></p>
+<p align="center"><a href="https://cdn.jsdelivr.net/gh/mauriciogc/made-with-claude@main/juegos/solitaire/partida.mp4"><img src="juegos/solitaire/animacion.webp" alt="Video de Solitaire" width="760"></a></p>
 
 <p align="center">
   <a href="https://mauriciogc.github.io/solitaire/"><img src="img/jugar.svg" alt="Jugar Solitaire" height="46"></a>
-  <a href="https://cdn.jsdelivr.net/gh/mauriciogc/made-with-claude@main/juegos/solitaire/video.mp4"><img src="img/ver-video.svg" alt="Ver el video de Solitaire" height="46"></a>
+  <a href="https://cdn.jsdelivr.net/gh/mauriciogc/made-with-claude@main/juegos/solitaire/partida.mp4"><img src="img/ver-video.svg" alt="Ver el video de Solitaire" height="46"></a>
   <a href="https://github.com/mauriciogc/solitaire"><img src="img/ver-codigo.svg" alt="Ver el código de Solitaire" height="46"></a>
 </p>
 
 <p align="center">
   <img src="juegos/solitaire/mesa.webp" alt="Una mesa en espiral" title="Una mesa en espiral" width="32%">
-  <img src="juegos/solitaire/jefe.webp" alt="Contra la Medusa de plasma, un jefe" title="Contra la Medusa de plasma, un jefe" width="32%">
-  <img src="juegos/solitaire/mundo.webp" alt="El mapa de un mundo" title="El mapa de un mundo" width="32%">
+  <img src="juegos/solitaire/kraken.webp" alt="El manotazo del Kraken, un jefe" title="El manotazo del Kraken, un jefe" width="32%">
+  <img src="juegos/solitaire/evento.webp" alt="El evento de Día de Muertos" title="El evento de Día de Muertos" width="32%">
 </p>
 
 <table align="center">
@@ -169,11 +169,11 @@
   <img src="img/compu.svg" alt="Compu" height="28">
 </p>
 
-<p align="center"><a href="https://cdn.jsdelivr.net/gh/mauriciogc/made-with-claude@main/juegos/hexico/video.mp4"><img src="juegos/hexico/video.webp" alt="Video de Hexico" width="760"></a></p>
+<p align="center"><a href="https://cdn.jsdelivr.net/gh/mauriciogc/made-with-claude@main/juegos/hexico/partida.mp4"><img src="juegos/hexico/animacion.webp" alt="Video de Hexico" width="760"></a></p>
 
 <p align="center">
   <a href="https://mauriciogc.github.io/Hexico/"><img src="img/jugar.svg" alt="Jugar Hexico" height="46"></a>
-  <a href="https://cdn.jsdelivr.net/gh/mauriciogc/made-with-claude@main/juegos/hexico/video.mp4"><img src="img/ver-video.svg" alt="Ver el video de Hexico" height="46"></a>
+  <a href="https://cdn.jsdelivr.net/gh/mauriciogc/made-with-claude@main/juegos/hexico/partida.mp4"><img src="img/ver-video.svg" alt="Ver el video de Hexico" height="46"></a>
   <a href="https://github.com/mauriciogc/Hexico"><img src="img/ver-codigo.svg" alt="Ver el código de Hexico" height="46"></a>
 </p>
 
@@ -204,11 +204,11 @@
   <img src="img/offline.svg" alt="Sin internet" height="28">
 </p>
 
-<p align="center"><a href="https://cdn.jsdelivr.net/gh/mauriciogc/made-with-claude@main/juegos/stickn-peel/video.mp4"><img src="juegos/stickn-peel/video.webp" alt="Video de Stick’n Peel" width="300"></a></p>
+<p align="center"><a href="https://cdn.jsdelivr.net/gh/mauriciogc/made-with-claude@main/juegos/stickn-peel/partida.mp4"><img src="juegos/stickn-peel/animacion.webp" alt="Video de Stick’n Peel" width="300"></a></p>
 
 <p align="center">
   <a href="https://mauriciogc.github.io/stickn-peel/"><img src="img/jugar.svg" alt="Jugar Stick’n Peel" height="46"></a>
-  <a href="https://cdn.jsdelivr.net/gh/mauriciogc/made-with-claude@main/juegos/stickn-peel/video.mp4"><img src="img/ver-video.svg" alt="Ver el video de Stick’n Peel" height="46"></a>
+  <a href="https://cdn.jsdelivr.net/gh/mauriciogc/made-with-claude@main/juegos/stickn-peel/partida.mp4"><img src="img/ver-video.svg" alt="Ver el video de Stick’n Peel" height="46"></a>
   <a href="https://github.com/mauriciogc/stickn-peel"><img src="img/ver-codigo.svg" alt="Ver el código de Stick’n Peel" height="46"></a>
 </p>
 
@@ -236,11 +236,11 @@
   <img src="img/compu.svg" alt="Compu" height="28">
 </p>
 
-<p align="center"><a href="https://cdn.jsdelivr.net/gh/mauriciogc/made-with-claude@main/juegos/cubostudio/video.mp4"><img src="juegos/cubostudio/video.webp" alt="Video de CuboStudio" width="760"></a></p>
+<p align="center"><a href="https://cdn.jsdelivr.net/gh/mauriciogc/made-with-claude@main/juegos/cubostudio/partida.mp4"><img src="juegos/cubostudio/animacion.webp" alt="Video de CuboStudio" width="760"></a></p>
 
 <p align="center">
   <a href="https://mauriciogc.github.io/cuboStudio/"><img src="img/abrir.svg" alt="Abrir CuboStudio" height="46"></a>
-  <a href="https://cdn.jsdelivr.net/gh/mauriciogc/made-with-claude@main/juegos/cubostudio/video.mp4"><img src="img/ver-video.svg" alt="Ver el video de CuboStudio" height="46"></a>
+  <a href="https://cdn.jsdelivr.net/gh/mauriciogc/made-with-claude@main/juegos/cubostudio/partida.mp4"><img src="img/ver-video.svg" alt="Ver el video de CuboStudio" height="46"></a>
   <a href="https://github.com/mauriciogc/cuboStudio"><img src="img/ver-codigo.svg" alt="Ver el código de CuboStudio" height="46"></a>
 </p>
 
@@ -268,11 +268,11 @@
   <img src="img/compu.svg" alt="Compu" height="28">
 </p>
 
-<p align="center"><a href="https://cdn.jsdelivr.net/gh/mauriciogc/made-with-claude@main/juegos/living-world/video.mp4"><img src="juegos/living-world/video.webp" alt="Video de Living World" width="760"></a></p>
+<p align="center"><a href="https://cdn.jsdelivr.net/gh/mauriciogc/made-with-claude@main/juegos/living-world/partida.mp4"><img src="juegos/living-world/animacion.webp" alt="Video de Living World" width="760"></a></p>
 
 <p align="center">
   <a href="https://mauriciogc.github.io/living-world/"><img src="img/abrir.svg" alt="Abrir Living World" height="46"></a>
-  <a href="https://cdn.jsdelivr.net/gh/mauriciogc/made-with-claude@main/juegos/living-world/video.mp4"><img src="img/ver-video.svg" alt="Ver el video de Living World" height="46"></a>
+  <a href="https://cdn.jsdelivr.net/gh/mauriciogc/made-with-claude@main/juegos/living-world/partida.mp4"><img src="img/ver-video.svg" alt="Ver el video de Living World" height="46"></a>
 </p>
 
 <p align="center">
