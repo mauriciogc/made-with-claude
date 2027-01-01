@@ -102,7 +102,7 @@
   <img src="img/offline.svg" alt="Sin internet" height="28">
 </p>
 
-<p align="center"><a href="https://cdn.jsdelivr.net/gh/mauriciogc/made-with-claude@main/juegos/pounce/video.mp4"><img src="juegos/pounce/video.webp" alt="Video de Pounce!" width="300"></a></p>
+<p align="center"><a href="https://cdn.jsdelivr.net/gh/mauriciogc/made-with-claude@main/juegos/pounce/video.mp4"><img src="juegos/pounce/video.webp" alt="Video de Pounce!" width="760"></a></p>
 
 <p align="center">
   <a href="https://mauriciogc.github.io/pounce/"><img src="img/jugar.svg" alt="Jugar Pounce!" height="46"></a>
@@ -111,9 +111,9 @@
 </p>
 
 <p align="center">
-  <img src="juegos/pounce/1.webp" alt="Portada" title="Portada" height="380">
-  <img src="juegos/pounce/2.webp" alt="Una maleta y una lavadora en el camino" title="Una maleta y una lavadora en el camino" height="380">
-  <img src="juegos/pounce/3.webp" alt="Con pastel y todo" title="Con pastel y todo" height="380">
+  <img src="juegos/pounce/1.webp" alt="Portada" title="Portada" width="32%">
+  <img src="juegos/pounce/2.webp" alt="Libros, toallas y una caja en el camino" title="Libros, toallas y una caja en el camino" width="32%">
+  <img src="juegos/pounce/3.webp" alt="Caer en el centro sube el combo" title="Caer en el centro sube el combo" width="32%">
 </p>
 
 <table align="center">
@@ -146,9 +146,9 @@
 </p>
 
 <p align="center">
-  <img src="juegos/solitaire/1.webp" alt="Una mesa en espiral" title="Una mesa en espiral" height="175">
-  <img src="juegos/solitaire/2.webp" alt="Un jefe" title="Un jefe" height="175">
-  <img src="juegos/solitaire/3.webp" alt="El mapa" title="El mapa" height="175">
+  <img src="juegos/solitaire/1.webp" alt="Una mesa en espiral" title="Una mesa en espiral" width="32%">
+  <img src="juegos/solitaire/2.webp" alt="Contra la Medusa de plasma, un jefe" title="Contra la Medusa de plasma, un jefe" width="32%">
+  <img src="juegos/solitaire/3.webp" alt="El mapa de un mundo" title="El mapa de un mundo" width="32%">
 </p>
 
 <table align="center">
